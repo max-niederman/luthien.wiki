@@ -9,7 +9,7 @@ and can optionally have the following keys:
 - `name`: Unique name of the plugin. This is used as a unique identifier for the plugin's directories. If it isn't specified, the filename of the executable will be used with a leading `luthien-` removed.
 - `args`: A list of arguments which will be passed to the executable.
 - `env`: A map of environment variable names to string values. These are set as environment variables when the plugin is executed.
-- `options`: An arbitrary TOML value which is passed verbatim to the plugin. This can be used for plugins which require some configuration, but want to have their own full config file.
+- `options`: An arbitrary TOML value which is passed verbatim to the plugin. This can be used for plugins which require some configuration, but don't want to have their own full config file.
 
 ### Example
 ```toml
